@@ -1,0 +1,23 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: space-around;
+}
+.child {
+  height: 50px;
+  width: calc(25% - 10px);
+  background-color: blue;
+  color: #fff;
+  text-align: center;
+  border-radius: 5px;
+  line-height: 50px;
+}
+.large {
+  width: calc(50% - 10px);
+}
